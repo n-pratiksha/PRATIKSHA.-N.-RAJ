@@ -1,0 +1,5 @@
+{
+  "name": "AI Threat Intelligence Correlation Engine",
+  "description": "An AI-driven system to assist cybercrime investigators by automatically aggregating, normalizing, and correlating threat intelligence data about suspicious IP addresses from multiple open-source feeds.",
+  "requestFramePermissions": []
+}
